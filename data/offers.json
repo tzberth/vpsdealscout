@@ -7,13 +7,13 @@
     "kind": "promotion",
     "offer_url": "https://www.ionos.com/servers/cheap-vps",
     "source_url": "https://www.ionos.com/servers/cheap-vps",
-    "fetched_at": "2026-12-11T15:03:58+00:00",
+    "fetched_at": "2026-12-12T09:32:59+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:03:58+08:00"
+    "reviewed_at": "2026-12-12T17:32:59+08:00"
   },
   {
     "id": "vps-net",
@@ -23,13 +23,13 @@
     "kind": "promotion",
     "offer_url": "https://www.vps.net/20credit/",
     "source_url": "https://www.vps.net/20credit/",
-    "fetched_at": "2026-12-11T15:03:59+00:00",
+    "fetched_at": "2026-12-12T09:33:00+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:03:59+08:00"
+    "reviewed_at": "2026-12-12T17:33:00+08:00"
   },
   {
     "id": "ovhcloud-us",
@@ -39,7 +39,7 @@
     "kind": "pricing",
     "offer_url": "https://us.ovhcloud.com/vps/",
     "source_url": "https://us.ovhcloud.com/vps/",
-    "fetched_at": "2026-12-11T15:03:59+00:00",
+    "fetched_at": "2026-12-12T09:33:00+00:00",
     "offer_name": "VPS-1",
     "price_status": "Found",
     "currency_status": "Found",
@@ -48,7 +48,7 @@
     "price": "4.54",
     "price_display": "$4.54/month",
     "currency": "USD",
-    "reviewed_at": "2026-12-11T23:03:59+08:00"
+    "reviewed_at": "2026-12-12T17:33:00+08:00"
   },
   {
     "id": "hetzner-cloud",
@@ -58,13 +58,13 @@
     "kind": "pricing",
     "offer_url": "https://www.hetzner.com/cloud/",
     "source_url": "https://www.hetzner.com/cloud/",
-    "fetched_at": "2026-12-11T15:04:00+00:00",
+    "fetched_at": "2026-12-12T09:33:01+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:00+08:00"
+    "reviewed_at": "2026-12-12T17:33:01+08:00"
   },
   {
     "id": "buyvm",
@@ -74,13 +74,13 @@
     "kind": "pricing",
     "offer_url": "https://buyvm.net/kvm-dedicated-server-slices/",
     "source_url": "https://buyvm.net/kvm-dedicated-server-slices/",
-    "fetched_at": "2026-12-11T15:04:01+00:00",
+    "fetched_at": "2026-12-12T09:33:02+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:01+08:00"
+    "reviewed_at": "2026-12-12T17:33:02+08:00"
   },
   {
     "id": "clouvider",
@@ -90,7 +90,7 @@
     "kind": "pricing",
     "offer_url": "https://console.clouvider.co.uk/products/",
     "source_url": "https://console.clouvider.co.uk/products/",
-    "fetched_at": "2026-12-11T15:04:03+00:00",
+    "fetched_at": "2026-12-12T09:33:03+00:00",
     "offer_name": "VPS",
     "price_status": "Found",
     "currency_status": "Found",
@@ -99,7 +99,7 @@
     "price": "3.50",
     "price_display": "£3.50 GBP",
     "currency": "GBP",
-    "reviewed_at": "2026-12-11T23:04:03+08:00"
+    "reviewed_at": "2026-12-12T17:33:03+08:00"
   },
   {
     "id": "hostwinds",
@@ -109,13 +109,13 @@
     "kind": "pricing",
     "offer_url": "https://www.hostwinds.com/vps/linux",
     "source_url": "https://www.hostwinds.com/vps/linux",
-    "fetched_at": "2026-12-11T15:04:03+00:00",
+    "fetched_at": "2026-12-12T09:33:04+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:03+08:00"
+    "reviewed_at": "2026-12-12T17:33:04+08:00"
   },
   {
     "id": "scaleway",
@@ -125,13 +125,13 @@
     "kind": "pricing",
     "offer_url": "https://www.scaleway.com/en/pricing/",
     "source_url": "https://www.scaleway.com/en/pricing/",
-    "fetched_at": "2026-11-25T08:32:35+00:00",
+    "fetched_at": "2026-12-12T09:33:07+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:07+08:00"
+    "reviewed_at": "2026-12-12T17:33:07+08:00"
   },
   {
     "id": "servarica",
@@ -141,13 +141,13 @@
     "kind": "pricing",
     "offer_url": "https://servarica.com/",
     "source_url": "https://servarica.com/",
-    "fetched_at": "2026-12-11T15:04:08+00:00",
+    "fetched_at": "2026-12-12T09:33:08+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:08+08:00"
+    "reviewed_at": "2026-12-12T17:33:08+08:00"
   },
   {
     "id": "servers-com",
@@ -157,13 +157,13 @@
     "kind": "pricing",
     "offer_url": "https://www.servers.com/products/cloud-servers",
     "source_url": "https://www.servers.com/products/cloud-servers",
-    "fetched_at": "2026-12-11T15:04:09+00:00",
+    "fetched_at": "2026-12-12T09:33:09+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:09+08:00"
+    "reviewed_at": "2026-12-12T17:33:09+08:00"
   },
   {
     "id": "cherry-servers",
@@ -179,7 +179,7 @@
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:10+08:00"
+    "reviewed_at": "2026-12-12T17:33:10+08:00"
   },
   {
     "id": "cloudcone",
@@ -196,7 +196,7 @@
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
     "price_display": "$28 per year",
-    "reviewed_at": "2026-12-11T23:04:10+08:00"
+    "reviewed_at": "2026-12-12T17:33:10+08:00"
   },
   {
     "id": "amazon-lightsail",
@@ -206,13 +206,13 @@
     "kind": "pricing",
     "offer_url": "https://aws.amazon.com/lightsail/pricing/",
     "source_url": "https://aws.amazon.com/lightsail/pricing/",
-    "fetched_at": "2026-12-11T15:04:11+00:00",
+    "fetched_at": "2026-12-12T09:33:10+00:00",
     "offer_name": "Not found this check",
     "price_status": "Not found this check",
     "currency_status": "Not found this check",
     "conditions": "Not found this check",
     "valid_until_status": "Not found this check",
-    "reviewed_at": "2026-12-11T23:04:11+08:00"
+    "reviewed_at": "2026-12-12T17:33:10+08:00"
   },
   {
     "id": "serverspace",
@@ -222,7 +222,7 @@
     "kind": "pricing",
     "offer_url": "https://serverspace.io/services/vps-server/",
     "source_url": "https://serverspace.io/services/vps-server/",
-    "fetched_at": "2026-12-11T15:04:13+00:00",
+    "fetched_at": "2026-12-12T09:33:13+00:00",
     "offer_name": "Cloud VPS",
     "price_status": "Found",
     "currency_status": "Found",
@@ -231,6 +231,6 @@
     "price": "4.1",
     "price_display": "4.1 €/mo",
     "currency": "EUR",
-    "reviewed_at": "2026-12-11T23:04:13+08:00"
+    "reviewed_at": "2026-12-12T17:33:13+08:00"
   }
 ]
